@@ -1,5 +1,5 @@
 {
-  "name": "DocumentReader",
+  "name": "Document",
   "private": true,
   "version": "0.0.1",
   "type": "module",
@@ -12,8 +12,8 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@regulaforensics/ionic-native-document-reader": "9.12.912-rc",
-    "@regulaforensics/cordova-plugin-document-reader-api": "9.12.1016-rc",
+    "@regulaforensics/ionic-native-document-reader": "9.11.913-rc",
+    "@regulaforensics/cordova-plugin-document-reader-api": "9.11.1017-rc",
     "@regulaforensics/cordova-plugin-document-reader-core-fullauthrfid": "9.12.4247-rc",
     "@awesome-cordova-plugins/camera": "6.6.0",
     "@awesome-cordova-plugins/file": "6.6.0",
