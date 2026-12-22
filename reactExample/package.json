@@ -12,9 +12,9 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@regulaforensics/ionic-native-document-reader": "9.12.937-rc",
-    "@regulaforensics/cordova-plugin-document-reader-api": "9.12.1041-rc",
-    "@regulaforensics/cordova-plugin-document-reader-core-fullauthrfid": "9.12.4323-rc",
+    "@regulaforensics/ionic-native-document-reader": "9.12.939-rc",
+    "@regulaforensics/cordova-plugin-document-reader-api": "9.12.1043-rc",
+    "@regulaforensics/cordova-plugin-document-reader-core-fullauthrfid": "9.12.4339-rc",
     "@awesome-cordova-plugins/camera": "6.6.0",
     "@awesome-cordova-plugins/file": "6.6.0",
     "@capacitor/android": "5.6.0",
