@@ -540,6 +540,8 @@ export declare class ScannerConfig {
     extPortrait?: string;
     onlineProcessingConfig?: OnlineProcessingConfig;
     cameraId?: number;
+    cameraRotationAngle?: number;
+    usbCameraMirrorPreview?: boolean;
     static fromJson(jsonObject?: any): ScannerConfig | undefined;
 }
 export declare class RecognizeConfig {
@@ -1102,6 +1104,7 @@ export declare class RFIDScenario {
     baseSMProcedure?: number;
     pacePasswordType?: number;
     terminalType?: number;
+    nfcPollingOptions?: number[];
     password?: string;
     pkdPA?: string;
     pkdEAC?: string;
@@ -2792,6 +2795,7 @@ export declare const CameraMode: {
     AUTO: number;
     CAMERA1: number;
     CAMERA2: number;
+    CAMERA_EXTERNAL_USB: number;
 };
 export declare const CaptureMode: {
     AUTO: number;
@@ -2908,6 +2912,12 @@ export declare const eRFID_DataFile_Type: {
     DFT_POST_CA_CHECK_PK: number;
     DFT_POST_CA_CHECK_SK: number;
     DFT_ID_DG22: number;
+};
+export declare const NFCPollingOption: {
+    ISO14443: number;
+    ISO15693: number;
+    ISO18092: number;
+    PACE: number;
 };
 export declare const eVisualFieldType: {
     FT_DOCUMENT_CLASS_CODE: number;
@@ -5364,6 +5374,7 @@ export declare const Enum: {
         AUTO: number;
         CAMERA1: number;
         CAMERA2: number;
+        CAMERA_EXTERNAL_USB: number;
     };
     CaptureMode: {
         AUTO: number;
@@ -5480,6 +5491,12 @@ export declare const Enum: {
         DFT_POST_CA_CHECK_PK: number;
         DFT_POST_CA_CHECK_SK: number;
         DFT_ID_DG22: number;
+    };
+    NFCPollingOption: {
+        ISO14443: number;
+        ISO15693: number;
+        ISO18092: number;
+        PACE: number;
     };
     eVisualFieldType: {
         FT_DOCUMENT_CLASS_CODE: number;
