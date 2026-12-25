@@ -13,9 +13,9 @@
   },
   "private": true,
   "dependencies": {
-    "@regulaforensics/ionic-native-document-reader": "9.12.947-rc",
-    "@regulaforensics/cordova-plugin-document-reader-api": "9.12.1051-rc",
-    "@regulaforensics/cordova-plugin-document-reader-core-fullauthrfid": "9.12.4368-rc",
+    "@regulaforensics/ionic-native-document-reader": "9.13.949-rc",
+    "@regulaforensics/cordova-plugin-document-reader-api": "9.13.1053-rc",
+    "@regulaforensics/cordova-plugin-document-reader-core-fullauthrfid": "9.13.4383-rc",
     "cordova-plugin-camera": "7.0.0",
     "@awesome-cordova-plugins/camera": "6.6.0",
     "@awesome-cordova-plugins/core": "6.6.0",
