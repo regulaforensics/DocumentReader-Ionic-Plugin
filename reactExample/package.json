@@ -12,8 +12,8 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@regulaforensics/ionic-native-document-reader": "9.13.957-rc",
-    "@regulaforensics/cordova-plugin-document-reader-api": "9.13.1061-rc",
+    "@regulaforensics/ionic-native-document-reader": "9.13.959-rc",
+    "@regulaforensics/cordova-plugin-document-reader-api": "9.13.1063-rc",
     "@regulaforensics/cordova-plugin-document-reader-core-fullauthrfid": "9.13.4399-rc",
     "@awesome-cordova-plugins/camera": "6.6.0",
     "@awesome-cordova-plugins/file": "6.6.0",
